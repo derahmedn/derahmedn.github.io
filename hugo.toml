@@ -11,7 +11,7 @@ enableRobotsTXT = true
   home = ["HTML", "RSS", "JSON"]
 
 [params]
-  description = "A Computer Engineering student talking about what's interesting to him (what an arrogant description)"
+  description = "My personal brain dump"
   author = "Ahmed Nader"
   defaultTheme = "auto"
   ShowReadingTime = true
@@ -23,7 +23,7 @@ enableRobotsTXT = true
 
   [params.homeInfoParams]
     Title = "Ahmed Nader"
-    Content = "A Computer Engineering student talking about what's interesting to him (what an arrogant description)"
+    Content = "My personal brain dump"
 
   [[params.socialIcons]]
     name = "github"
