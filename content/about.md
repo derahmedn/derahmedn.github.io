@@ -9,5 +9,5 @@ Computer & Communication Engineering student at Alexandria University (expected 
 
 Write-ups here cover projects across software, systems, and embedded work: what was built, how it works, and what went wrong along the way.
 
-- GitHub: [ahmedn18](https://github.com/ahmedn18)
+- GitHub: [derahmedn](https://github.com/derahmedn)
 - LinkedIn: [Ahmed Nader](https://www.linkedin.com/in/ahmed-nader-9a11262b5)

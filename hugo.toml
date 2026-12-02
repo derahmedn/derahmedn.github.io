@@ -1,4 +1,4 @@
-baseURL = "https://ahmedn18.github.io/"
+baseURL = "https://derahmedn.github.io/"
 locale = "en-us"
 title = "Ahmed Nader"
 theme = "PaperMod"
@@ -27,7 +27,7 @@ enableRobotsTXT = true
 
   [[params.socialIcons]]
     name = "github"
-    url = "https://github.com/ahmedn18"
+    url = "https://github.com/derahmedn"
 
   [[params.socialIcons]]
     name = "linkedin"

@@ -1,6 +1,6 @@
-# ahmedn18.github.io
+# derahmedn.github.io
 
-Personal technical blog built with [Hugo](https://gohugo.io) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme, deployed to GitHub Pages at https://ahmedn18.github.io.
+Personal technical blog built with [Hugo](https://gohugo.io) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme, deployed to GitHub Pages at https://derahmedn.github.io.
 
 ## Write a post
 
@@ -38,5 +38,5 @@ GitHub Actions builds and deploys the site on every push to `main` (see `.github
 The theme is a git submodule:
 
 ```bash
-git clone --recurse-submodules https://github.com/ahmedn18/ahmedn18.github.io.git
+git clone --recurse-submodules https://github.com/derahmedn/derahmedn.github.io.git
 ```
