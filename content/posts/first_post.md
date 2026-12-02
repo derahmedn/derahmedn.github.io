@@ -1,4 +1,3 @@
-## Welcome to my new blog 
 
 
 This is the first post on my blog. Here you'll find my takes on things, my projects and other stuff. I hope you'll benefit from reading anything here :) 
