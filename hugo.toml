@@ -73,3 +73,10 @@ enableRobotsTXT = true
   ShowToc = false
   [cascade.target]
     path = "/posts/first_post"
+
+# Metadata for content/posts/social_media_part_1.md, which has no front matter.
+[[cascade]]
+  title = "Social Media, Part 1"
+  date = 2026-12-02T23:00:00+02:00
+  [cascade.target]
+    path = "/posts/social_media_part_1"
