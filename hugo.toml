@@ -65,3 +65,11 @@ enableRobotsTXT = true
         [markup.goldmark.extensions.passthrough.delimiters]
           block = [["\\[", "\\]"], ["$$", "$$"]]
           inline = [["\\(", "\\)"], ["$", "$"]]
+
+# Metadata for content/posts/first_post.md, which has no front matter.
+[[cascade]]
+  title = "Welcome to my new blog"
+  date = 2026-12-02
+  ShowToc = false
+  [cascade.target]
+    path = "/posts/first_post"
